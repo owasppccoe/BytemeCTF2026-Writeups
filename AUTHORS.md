@@ -10,7 +10,7 @@ Meet the 20 authors and challenge creators behind ByteMeCTF 2026, organized by t
 |:---:|---|---|:---:|---|
 | <img src="https://github.com/suyog-jadhav.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Suyog Jadhav" /> | **Suyog Jadhav** | [@suyog-jadhav](https://github.com/suyog-jadhav) | 20 | Binary Exploitation, Reverse Engineering, Cryptography, Stego / Misc, OSINT |
 | <img src="https://github.com/sarthak-warale.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Sarthak Warale" /> | **Sarthak Warale** | [@sarthak-warale](https://github.com/sarthak-warale) | 10 | OSINT (The Traveller's Trail), Memory Forensics (Volatility 3) |
-| <img src="https://github.com/Pratik8262.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Pratik Jadhav" /> | **Pratik Jadhav** | [@Pratik8262](https://github.com/Pratik8262) | 6 | Web Exploitation, Mobile / Android Reverse Engineering |
+| <img src="https://github.com/pratikjadhav07.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Pratik Jadhav" /> | **Pratik Jadhav** | [@pratikjadhav07](https://github.com/pratikjadhav07) | 6 | Web Exploitation, Mobile / Android Reverse Engineering |
 | <img src="https://github.com/SomayRathod.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Somay Rathod" /> | **Somay Rathod** | [@SomayRathod](https://github.com/SomayRathod) | 3 | Forensics (Hex Carving), OSINT (Constellation Triangulation) |
 | <img src="https://github.com/aryanbansode.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Aryan Bansode" /> | **Aryan Bansode** | [@aryanbansode](https://github.com/aryanbansode) | 2 | Web Exploitation (SSRF, PDF Generator XSS) |
 | <img src="https://github.com/Ishaan-Jog.png?size=80" width="50" height="50" style="border-radius:50%;" alt="Ishaan Jog" /> | **Ishaan Jog** | [@Ishaan-Jog](https://github.com/Ishaan-Jog) | 2 | AI / LLM Jailbreaking, Network Forensics (TLS PCAP) |
@@ -84,7 +84,7 @@ Meet the 20 authors and challenge creators behind ByteMeCTF 2026, organized by t
 
 ---
 
-### <img src="https://github.com/Pratik8262.png?size=80" width="32" height="32" style="border-radius:50%; vertical-align:middle;" /> Pratik Jadhav ([@Pratik8262](https://github.com/Pratik8262))
+### <img src="https://github.com/pratikjadhav07.png?size=80" width="32" height="32" style="border-radius:50%; vertical-align:middle;" /> Pratik Jadhav ([@pratikjadhav07](https://github.com/pratikjadhav07))
 * **Web Exploitation**
   * [Signal Console](Writeups/pratik/Web/signal_console.md) - SSTI in Jinja2, Sandboxed Execution Bypass
   * [Soul Fragment Race](Writeups/pratik/Web/soul_fragment_race.md) - Concurrency Flaw, Token Recovery Race Condition
